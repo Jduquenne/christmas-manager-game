@@ -1,0 +1,31 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* Aucun scroll autorisé */
+  background-color: #0f1e3d;
+  touch-action: none; /* Désactive le zoom/pan tactile du navigateur */
+  user-select: none; /* Empêche la sélection de texte */
+  -webkit-user-select: none;
+}
+
+#root,
+#game-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+canvas {
+  display: block; /* Évite les scrollbars fantômes */
+  width: 100% !important;
+  height: 100% !important;
+}
